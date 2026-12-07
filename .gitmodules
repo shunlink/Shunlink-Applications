@@ -1,0 +1,9 @@
+[submodule "Bidding"]
+	path = Bidding
+	url = https://github.com/shunlink/main-bidding.git
+[submodule "SarathiByShunlink"]
+	path = SarathiByShunlink
+	url = https://github.com/shunlink/Saarthi-App
+[submodule "tms"]
+	path = tms
+	url = https://github.com/shunlink/tms.git
